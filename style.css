@@ -129,10 +129,34 @@ main {
 }
 
 .driver-card {
+  display: grid;
+  grid-template-columns: 80px 1fr;
+  gap: 16px;
+  align-items: start;
   background-color: #111827;
   border: 1px solid #374151;
   border-radius: 20px;
   padding: 22px;
+}
+
+.card-image-placeholder {
+  width: 80px;
+  height: 80px;
+  border-radius: 18px;
+  background: #111827;
+  border: 1px dashed #60a5fa;
+  display: grid;
+  place-items: center;
+  color: #60a5fa;
+  text-align: center;
+  font-size: 0.78rem;
+  padding: 10px;
+  grid-row: 1 / span 2;
+}
+
+.driver-card h3,
+.driver-card ul {
+  grid-column: 2;
 }
 
 .driver-card h3 {
@@ -177,6 +201,21 @@ main {
 
   .site-header {
     padding-bottom: 32px;
+  }
+
+  .driver-card {
+    grid-template-columns: 1fr;
+  }
+
+  .card-image-placeholder {
+    grid-column: 1;
+    grid-row: 1;
+    justify-self: center;
+  }
+
+  .driver-card h3,
+  .driver-card ul {
+    grid-column: 1;
   }
 }
 
