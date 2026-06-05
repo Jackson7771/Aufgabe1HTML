@@ -1,31 +1,3 @@
 # Formel 1 Teams
 
-# Intro
-
-Ich habe eine kleine Webseite erstellt, bei welcher man eine Übersicht über alle aktuellen Formel 1 - Fahrer erhält. Geordnet sind die nach ihren jeweiligen Team, beim 
-
-## Inhalt
-
-- `index.html` – Startseite mit Teamübersicht und Link zum Rekorde-Bereich
-- `team-*.html` – Einzelne Teamseiten mit Fahrerprofilen, Flaggen und Statistiken
-- `team-rekorde.html` – Rekorde-Seite mit Höchstwerten in den wichtigsten Kategorien
-- `style.css` – Gemeinsame Gestaltung und responsive Layout
-
-## Features
-
-- Semantische HTML-Struktur mit `header`, `main`, `section` und `article`
-- Externes Stylesheet
-- CSS Grid für Karten- und Formular-Layout
-- Responsive Design für kleinere Bildschirme
-- Fahrer-Flags als Bilder eingebunden
-
-## Nutzung
-
-1. Öffne die Datei `index.html` im Browser.
-2. Wähle ein Team aus der Übersicht für Details.
-3. Auf der Rekorde-Seite siehst du die höchsten Werte der wichtigsten Kategorien.
-
-## Hinweise
-
-- Es ist keine Build-Umgebung nötig.
-- Alle Inhalte sind statisch und können lokal geöffnet werden.
+Ich habe eine kleine Webseite erstellt, bei welcher man eine Übersicht über alle aktuellen Formel 1 - Fahrer erhält. Geordnet sind die nach ihren jeweiligen Teams. Durch ein Klick auf eins der Teams kommt man auf die Übersicht zu den beiden zugehörigen Fahrern. Anschließend kann man durch die Betätigung des Buttons 'Zurück zur Teamübersicht' wieder auf die Startseite gelangen. Zusätzlich zur Übersicht zu den 11 Teams gibt es eine kurze Übersicht über die Rekorde verschiedener Kategorien, diese Rekorde können über den zugehörigen Reiter 'Rekorde' eingesehen werden. Zu jedem Fahrer gibt es aktuelle (Stand 5. Juni 2026) Daten. Diese habe ich mir von einer anderen Webseite geholt. Ich habe zur Bearbeitung den KI-Assistenten genutzt, allerdings darauf geachtet, dass es nachvollziehbar für mich ist, was dieser gemacht hat. Ich habe zudem nur Grid verwendet, da es sich für mich in der Aufgabenstellung so las, dass man nur entweder Flex oder Grid verwenden soll und nicht beides. Grid ist für mich die deutlich flexiblere (klingt sehr paradox) Lösung gegenüber Flex. 
